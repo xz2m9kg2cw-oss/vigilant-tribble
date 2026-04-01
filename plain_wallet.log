@@ -1,0 +1,12 @@
+2026-Mar-24 09:11:39.115263 [tid:0x20822e200] Plain wallet initialized: Zano v2.1.7.424[9aaa0f8], log location: /var/mobile/Containers/Data/Application/8BEDFE0B-844D-43C9-BA85-C17A84556525/Documents/logs/plain_wallet.log
+2026-Mar-24 09:11:39.117040 [tid:0x20822e200] Initing...
+2026-Mar-24 09:11:39.117060 [tid:0x20822e200] Detecting APPDIR... 
+2026-Mar-24 09:11:39.117227 [tid:0x20822e200] [INIT PLAIN_WALLET_INSTANCE] Ver:2.1.7.424[9aaa0f8](Release)
+Working dir: /var/mobile/Containers/Data/Application/8BEDFE0B-844D-43C9-BA85-C17A84556525/Documents
+URL: https://zano.api.wombat.systems,  port: 443
+2026-Mar-24 09:28:49.930514 [tid:0x16dc2f000] [BACKEND_M]Failed to call get_info
+2026-Mar-24 09:28:59.938263 [tid:0x16dc2f000] [BACKEND_M]Failed to call get_info
+2026-Mar-24 09:29:09.943941 [tid:0x16dc2f000] [BACKEND_M]Failed to call get_info
+2026-Mar-24 09:29:19.949515 [tid:0x16dc2f000] [BACKEND_M]Failed to call get_info
+2026-Mar-24 09:29:29.955313 [tid:0x16dc2f000] [BACKEND_M]Failed to call get_info
+2026-Mar-24 09:29:39.960892 [tid:0x16dc2f000] [BACKEND_M]Failed to call get_info
